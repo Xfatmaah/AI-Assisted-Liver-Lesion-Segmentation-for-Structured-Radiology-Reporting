@@ -9,7 +9,6 @@
 ![Segmentation](https://img.shields.io/badge/segmentation-TotalSegmentator-orange)
 ![Tests](https://img.shields.io/badge/tests-pytest-informational)
 ![Status](https://img.shields.io/badge/status-research%20prototype-lightgrey)
-زز
 
 </div>
 
